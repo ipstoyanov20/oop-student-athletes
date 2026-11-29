@@ -11,7 +11,6 @@ add_executable(students
 )
 
 if (MSVC)
-    # /utf-8 - изходният код и низовете са в UTF-8 (нужно за кирилицата)
     target_compile_options(students PRIVATE /utf-8 /W4)
 else()
     target_compile_options(students PRIVATE -Wall -Wextra -pedantic)

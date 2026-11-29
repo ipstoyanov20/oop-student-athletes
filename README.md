@@ -58,8 +58,8 @@
 ```
 oop-student-athletes/
 ├── src/
-│   ├── Student.h / Student.cpp    # базов клас Student
-│   ├── Player.h  / Player.cpp     # клас наследник Player (Спортист)
+│   ├── Student.hpp / Student.cpp  # базов клас Student
+│   ├── Player.hpp  / Player.cpp   # клас наследник Player (Спортист)
 │   └── main.cpp                   # main(): точки а) – г) от заданието
 ├── examples/
 │   ├── control_input.txt          # вход за контролен пример 1
