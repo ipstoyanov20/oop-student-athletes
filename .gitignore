@@ -1,0 +1,22 @@
+# Компилирани файлове
+students
+*.exe
+*.o
+*.obj
+
+# Build папки (CMake, Visual Studio, CLion)
+build/
+out/
+cmake-build-*/
+.vs/
+x64/
+Debug/
+Release/
+
+# Редактори и ОС
+.vscode/
+.idea/
+.DS_Store
+
+# Временни файлове на Word
+~$*.docx
